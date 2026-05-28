@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="portafolio-practica.png">
+    <link rel="stylesheet" href="portafolioSBZ.css">
+    <title>Portafolio | SBZ</title>
+</head>
+<body>
+    <header>
+        <button id="theme-toggle" class="btn-theme" aria-label="Cambiar tema">Luna</button>
+        <h1>Sebastián Beniamin Zidar</h1>
+        <p>Estudiante de DAWº1</p>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#mi_ser">Mi ser</a></li>
+                <li><a href="#estudios">Estudios</a></li>
+                <li><a href="#proyectos">Proyectos futuros y escolares</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <div class="contenedor-flex">
+            <section id="mi_ser">
+                <h2>Mi ser</h2>
+                <p>Buenos días, yo soy Sebastian Beniamin Zidar, estudio en el instituto de IES Juan Bosco en el 1º Grado Superior de DAW.</p>
+                <h3>Conocimientos que poseo sobre la informática:</h3>
+                <ul>
+                    <li>HTML5.</li>
+                    <li>CSS.</li>
+                    <li>Javascript.</li>
+                    <li>Java.</li>
+                    <li>PHP.</li>
+                    <li>MYSQL (con la IDE "Oracle SQL Developer").</li>
+                    <li>Montaje.</li>
+                    <li>
+                        Me sé manejar con las terminales de los SO:
+                        <ul>
+                            <li>Windows (PowerShell y CMD).</li>
+                            <li>Linux (Bash y Zsh).</li>
+                        </ul>
+                    </li>
+                    <li>GitHub.</li>
+                    <li>XML.</li>
+                    <li>JSON.</li>
+                    <li>YAML.</li>
+                    <li>DTD.</li>
+                    <li>XPATH.</li>
+                </ul>
+            </section>
+            
+            <aside class="form_preguntas">
+                <h3>Preguntas/Sugerencias</h3>
+                <form>
+                    <label for="nombre">Tu nombre de usuario:</label>
+                    <input type="text" id="nombre" name="nombre">
+                    
+                    <label for="pregunta">Tu pregunta:</label>
+                    <textarea id="pregunta" name="pregunta" rows="4"></textarea>
+
+                    <button type="submit">ENVIAR</button>
+                </form>
+            </aside>
+        </div>
+
+        <section id="estudios">
+            <h2>Mis Estudios</h2>
+            <div class="contenedor-estudios-dinamico">
+                <div id="lista-estudios" class="estudios-grid"></div>
+                
+                <aside class="form-nuevo-estudio">
+                    <h3>Añadir Nuevo Estudio</h3>
+                    <form id="form-estudio">
+                        <label for="titulo-estudio">Título del estudio:</label>
+                        <input type="text" id="titulo-estudio" required>
+                        
+                        <label for="centro-estudio">Centro / Instituto:</label>
+                        <input type="text" id="centro-estudio" required>
+                        
+                        <label for="anio-estudio">Año de finalización:</label>
+                        <input type="text" id="anio-estudio" required>
+                        
+                        <button type="submit">REGISTRAR ESTUDIO</button>
+                    </form>
+                </aside>
+            </div>
+        </section>
+
+        <section id="proyectos">
+            <h2>Proyectos de GitHub (Repositorios Reales)</h2>
+            <div id="github-repos" class="proyectos-grid">
+                <p id="repos-cargando">Cargando repositorios desde GitHub...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <h2>Contacto</h2>
+        <p>Mi pasión es poder llegar a tener la sapiencia y la fluidez de poder crear videojuegos divertidos y entretenidos.</p>
+        
+        <div id="mi-contacto">
+            <h3>Información de Contacto</h3>
+            <p>Mi gmail: <a href="mailto:zidarsebastianbeniamin@gmail.com">zidarsebastianbeniamin@gmail.com</a></p>               
+            <div class="redes-sociales">
+                <a href="https://linkedin.com" target="_blank" class="btn-red">
+                    <img src="logo_linkedin.png" alt="LinkedIn" width="20"> LinkedIn
+                </a>   
+                <a href="https://github.com" target="_blank" class="btn-red">
+                    <img src="logo_github.png" alt="GitHub" width="20"> GitHub
+                </a>  
+            </div>
+        </div>
+        <p class="copyright">&copy; Copyright 2026 Portafolio SBZ (IES Juan Bosco)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
